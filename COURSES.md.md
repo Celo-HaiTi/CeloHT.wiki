@@ -1,4 +1,4 @@
-# COURSES.md
+
 
 > Official learning programs offered by the CeloHT ecosystem.
 
