@@ -1,4 +1,4 @@
-# AMBASSADORS.md
+
 
 # CeloHT Ambassador Program
 
