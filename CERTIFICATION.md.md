@@ -1,4 +1,4 @@
-# CERTIFICATION.md
+
 
 > Official certification framework for learners who complete educational programs within the CeloHT ecosystem.
 
