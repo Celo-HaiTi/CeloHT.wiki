@@ -1,4 +1,4 @@
-# CASE_STUDIES.md
+
 
 # CeloHT Case Studies
 
