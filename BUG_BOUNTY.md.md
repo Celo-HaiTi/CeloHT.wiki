@@ -1,4 +1,4 @@
-# BUG_BOUNTY.md
+
 
 # CeloHT Bug Bounty Program
 
