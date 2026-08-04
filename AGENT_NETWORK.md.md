@@ -1,4 +1,3 @@
-# AGENT_NETWORK.md
 
 > A decentralized network of trusted community agents expanding access to digital financial services.
 
