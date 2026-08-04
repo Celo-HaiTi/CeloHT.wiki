@@ -123,3 +123,9 @@ Together, we can make decentralized technology accessible to everyone.
 - CODE_OF_CONDUCT.md
 
 ---
+
+## Maintained By
+
+The CeloHT Community
+
+Founder: **Johnny Dubic**
