@@ -1,5 +1,3 @@
-# CODE_OF_CONDUCT.md
-
 # CeloHT Code of Conduct
 
 ## Our Commitment
