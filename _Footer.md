@@ -1,0 +1,1 @@
+© 2026 CeloHT - Open Source. Global Impact. Licensed under MIT.
