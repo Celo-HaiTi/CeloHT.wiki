@@ -1,4 +1,3 @@
-# COMMUNITY.md
 
 # CeloHT Community
 
