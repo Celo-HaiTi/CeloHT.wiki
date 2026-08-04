@@ -1,4 +1,4 @@
-# CLI.md
+
 
 > Official command-line interface for developers and administrators working with the CeloHT ecosystem.
 
