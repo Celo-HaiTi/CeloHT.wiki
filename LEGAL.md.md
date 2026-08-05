@@ -1,4 +1,4 @@
-# LEGAL.md
+
 
 # CeloHT Legal Information
 
