@@ -1,4 +1,4 @@
-# FUNDING_POLICY.md
+
 
 # CeloHT Funding Policy
 
