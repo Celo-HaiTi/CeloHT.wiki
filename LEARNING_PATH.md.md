@@ -466,4 +466,4 @@ Questions about education may be submitted through:
 
 **Copyright © 2026 CeloHT Contributors**
 
-Licensed under the MIT License.
+Apache License 2.0
